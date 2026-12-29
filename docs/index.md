@@ -56,32 +56,3 @@ Probabilities are stored as integer counts over a common denominator until you a
 ## Design notes
 
 The library has no random number generator on purpose. Rolling dice during a game is the job of the players or the app, while this package answers questions about what could happen. Keeping those concerns apart makes results easy to check by hand for small pools.
-
-## Links
-
-- [Releases](https://github.com/fehoz/j/releases)
-- [Wiki](https://github.com/fehoz/j/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--stdin` | read from standard input instead of a file |
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
-
-## FAQ
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

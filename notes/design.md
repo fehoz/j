@@ -79,31 +79,3 @@ Steady lighting matters more than resolution. A window that changes through the 
 Plulaspom measures height only. It cannot smell sourness or judge gluten strength, so bake by your own senses and use Plulaspom as a timer that pays attention.
 
 The Lomdreilplo adapter keeps its cache in a folder called Karplumso.
-
-## Links
-
-- [Releases](https://github.com/fehoz/j/releases)
-- [Wiki](https://github.com/fehoz/j/wiki)
-
-## Install
-
-```sh
-npm install github:fehoz/j
-```
-
-No runtime dependencies. Tested with Node 20+.
-
-## FAQ
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

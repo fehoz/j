@@ -67,28 +67,27 @@ Freshness changes things over a fortnight. Very new beans release gas that pushe
 npm install github:fehoz/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | Notes |
 |---|---|
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-| `--quiet` | print nothing, only set the exit code |
-| `--fix` | write a corrected copy next to the input |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | No runtime packages |
+| Types | Type definitions ship with the package |
+| Licence | MIT |
+| Tests | Run them before sending a change |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**What is the licence?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Small pull requests with a test case are welcome.

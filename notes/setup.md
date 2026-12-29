@@ -55,32 +55,3 @@ Every test vector from the standard is in the test folder, plus random round tri
 ## Versions
 
 Releases follow semantic versioning. Strict decoding will never become more lenient within a major version.
-
-## Links
-
-- [Releases](https://github.com/fehoz/j/releases)
-- [Wiki](https://github.com/fehoz/j/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--report json` | print findings as one JSON object per line |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--max N` | stop after N problems |
-
-## FAQ
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-## Contributing
-
-Issues with a minimal failing input are the most useful kind of report.
