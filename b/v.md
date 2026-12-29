@@ -78,26 +78,27 @@ MIT
 - [Releases](https://github.com/fehoz/j/releases)
 - [Wiki](https://github.com/fehoz/j/wiki)
 
-## Options
+## Requirements
 
-| Flag | What it does |
+| Topic | Notes |
 |---|---|
-| `--max N` | stop after N problems |
-| `--fix` | write a corrected copy next to the input |
-| `--report json` | print findings as one JSON object per line |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT, see the LICENSE file |
+| Tests | Run them before sending a change |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Which runtime does it need?**
+Node 20 or later. Nothing else has to be installed.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it at work?**
+MIT. Commercial use is fine.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are types included?**
+Yes, types ship with it.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Small pull requests with a test case are welcome.

@@ -62,32 +62,3 @@ Start by copying each line of the board into the definition in the order it is w
 ## Limits
 
 The package calculates charges and nothing more: it does not read number plates, take payments or issue penalty notices. Public holidays must be supplied by you, since they differ between councils and change from time to time. Lost ticket fees are a policy decision left to the operator. Currency formatting is deliberately absent. Check the output against the printed sign before relying on it, because the sign is what drivers agree to.
-
-## Links
-
-- [Releases](https://github.com/fehoz/j/releases)
-- [Wiki](https://github.com/fehoz/j/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--max N` | stop after N problems |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--fix` | write a corrected copy next to the input |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-## Contributing
-
-Issues with a minimal failing input are the most useful kind of report.

@@ -62,28 +62,27 @@ Feed the library what actually happened and next year's plan improves. A call to
 npm install github:fehoz/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | What to expect |
 |---|---|
-| `--max N` | stop after N problems |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | None at runtime |
+| Types | Public functions are typed |
+| Licence | MIT |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are types included?**
+Yes. Public functions are typed.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Please include the exact input that misbehaves.

@@ -75,26 +75,27 @@ ISC
 - [Releases](https://github.com/fehoz/j/releases)
 - [Wiki](https://github.com/fehoz/j/wiki)
 
-## Options
+## Requirements
 
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--max N` | stop after N problems |
-| `--report json` | print findings as one JSON object per line |
-| `--stdin` | read from standard input instead of a file |
-| `--strict` | fail on the first problem instead of collecting all of them |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | No runtime packages |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Can I use it with type checking?**
+Yes. Public functions are typed.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Does it pull in other packages?**
+No, installing it adds only this package.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**What do I need to run it?**
+Node 20 or later. Nothing else has to be installed.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Small pull requests with a test case are welcome.

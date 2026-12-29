@@ -68,28 +68,27 @@ Cold heaps are perfectly respectable. If you never turn anything, say `method: "
 npm install github:fehoz/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | What to expect |
 |---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
-| `--max N` | stop after N problems |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Type definitions ship with the package |
+| Licence | MIT |
+| Tests | Run them before sending a change |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Are there any dependencies?**
+No. It has no runtime dependencies.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**How do I check a change?**
+Add a test for the case you care about and run the suite.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Can I use it at work?**
+MIT. Commercial use is fine.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Please include the exact input that misbehaves.

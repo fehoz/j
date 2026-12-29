@@ -60,23 +60,3 @@ The test folder holds small CSV files that each show one awkward case, from quot
 ## Versions
 
 Releases follow semantic versioning. A row that parsed one way must parse the same way in every later minor release; a fix that changes the parse of valid input waits for the next major version, with a note in the changelog.
-
-## Links
-
-- [Releases](https://github.com/fehoz/j/releases)
-- [Wiki](https://github.com/fehoz/j/wiki)
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

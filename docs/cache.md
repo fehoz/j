@@ -81,26 +81,27 @@ MIT
 - [Releases](https://github.com/fehoz/j/releases)
 - [Wiki](https://github.com/fehoz/j/wiki)
 
-## Options
+## Requirements
 
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
-| `--report json` | print findings as one JSON object per line |
+| Runtime | Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are types included?**
+Yes, types ship with it.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Small pull requests with a test case are welcome.
