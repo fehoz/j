@@ -65,28 +65,27 @@ Each sighting stores species, number, optional form and the minute offset from t
 npm install github:fehoz/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | Detail |
 |---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--quiet` | print nothing, only set the exit code |
-| `--fix` | write a corrected copy next to the input |
-| `--strict` | fail on the first problem instead of collecting all of them |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Are there any dependencies?**
+No. It has no runtime dependencies.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Issues with a minimal failing example are the most useful kind of report.

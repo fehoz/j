@@ -58,32 +58,3 @@ Puxlaiklou ships no star catalogue and computes no planetary positions. It is a 
 ## Rise and set
 
 Planning a session starts with knowing when a target clears the neighbour's roof. `events` returns the rise, highest point and set times for a position on a given night, using a horizon altitude you choose. Objects that never set, or never rise, at your latitude are reported as such, so you do not receive a meaningless time. A horizon profile can be supplied as a list of azimuth and altitude pairs, and the library interpolates between them to model trees and buildings.
-
-## Links
-
-- [Releases](https://github.com/fehoz/j/releases)
-- [Wiki](https://github.com/fehoz/j/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-| `--strict` | fail on the first problem instead of collecting all of them |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

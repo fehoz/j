@@ -69,28 +69,27 @@ Many readers enjoy looking back. Stembistha can hold several cards side by side,
 npm install github:fehoz/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Notes |
 |---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--report json` | print findings as one JSON object per line |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Public functions are typed |
+| Licence | MIT, see the LICENSE file |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are types included?**
+Yes, types ship with it.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**What do I need to run it?**
+Node 20 or later. Nothing else has to be installed.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Please include the exact input that misbehaves.

@@ -69,28 +69,27 @@ Keep last season's draw if you like. Passing the finishing order back as the ent
 npm install github:fehoz/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--max N` | stop after N problems |
-| `--report json` | print findings as one JSON object per line |
-| `--fix` | write a corrected copy next to the input |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Public functions are typed |
+| Licence | MIT, see the LICENSE file |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Does it pull in other packages?**
+No. It has no runtime dependencies.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**How do I check a change?**
+Add a test for the case you care about and run the suite.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Please include the exact input that misbehaves.
